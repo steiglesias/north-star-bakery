@@ -98,3 +98,28 @@ footer p { margin: 0; }
   .about-page .content-row > section { flex: 1 1 420px; }
   fieldset { padding: 1.2rem; }
 }
+
+/* Touchstone 4: favorites, inline validation, and accessible status feedback */
+.favorites-panel {
+  margin: 0 0 1.5rem;
+  padding: 1.2rem;
+  background: var(--golden-beige);
+  border: 1px solid var(--chocolate);
+  border-radius: .5rem;
+}
+.favorites-panel h3 { margin: 0 0 .7rem; font: bold 1.15rem var(--heading-font); }
+#favorite-count { font-weight: bold; }
+#favorite-list, #preorder-favorites-list { padding-left: 1.4rem; margin: .5rem 0 1rem; }
+.favorite-button { margin-top: .75rem; }
+.favorite-button[aria-pressed="true"], .secondary-button {
+  background: var(--cream);
+  color: var(--chocolate);
+  border: 1px solid var(--chocolate);
+}
+.action-link { display: inline-block; margin: 0 .5rem .75rem 0; padding: .65rem 1rem; border-radius: .35rem; background: var(--chocolate); color: var(--cream); font-weight: bold; }
+.action-link:hover { background: var(--terracotta); color: var(--cream); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.field-error:not(:empty) { display: block; margin-top: .35rem; color: var(--terracotta); font-weight: bold; }
+[aria-invalid="true"] { border: 2px solid var(--terracotta); }
+#form-feedback:not(:empty), #favorites-feedback:not(:empty) { padding: .8rem; border-left: 4px solid var(--terracotta); background: var(--golden-beige); color: var(--chocolate); margin: .7rem 0 0; }
+[hidden] { display: none !important; }

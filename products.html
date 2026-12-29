@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="products-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -21,6 +22,14 @@
   </header>
   <main id="main-content">
     <h1>Our Breads, Pastries and Cakes</h1>
+    <section class="favorites-panel" aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your saved favorites</h2>
+      <p>Save items you may want to preorder. Your choices stay in this browser.</p>
+      <p id="favorite-count" role="status" aria-live="polite">0 favorites saved</p>
+      <ul id="favorite-list"></ul>
+      <a class="action-link" href="contact.html">Continue to preorder form</a>
+      <button type="button" id="clear-favorites" class="secondary-button" disabled>Clear favorites</button>
+    </section>
     <div class="content-row">
     <section>
       <h2>Handmade Breads</h2>
@@ -30,15 +39,18 @@
         <img src="bakery-signature-loaf_c.png" alt="North Star's signature loaf">
         <figcaption>Our Signature Loaf is handmade in small batches.</figcaption>
       </figure>
+      <button type="button" class="favorite-button" data-product="signature-loaf" aria-pressed="false">Save Signature Loaf</button>
     </section>
     <section>
       <h2>Pastries</h2>
       <p>Flaky croissants, muffins and sweet treats ($3–$6 each).</p>
+      <button type="button" class="favorite-button" data-product="croissant" aria-pressed="false">Save Butter Croissant</button>
     </section>
     <section>
       <h2>Cakes</h2>
       <p>Celebration cakes in assorted flavors ($25–$60).</p>
       <p>Sample price ranges; final prices depend on size and availability.</p>
+      <button type="button" class="favorite-button" data-product="cake" aria-pressed="false">Save Celebration Cake</button>
     </section>
     </div>
     <p class="page-action"><a href="contact.html">Ask about a custom order or preorder</a></p>
